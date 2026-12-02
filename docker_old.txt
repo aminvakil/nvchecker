@@ -23,7 +23,7 @@
       "version": "noble-20261120.1"
     },
     "ubuntu26": {
-      "version": "resolute-20261105.1"
+      "version": "resolute-20261123"
     }
   }
 }
