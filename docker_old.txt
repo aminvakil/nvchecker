@@ -2,7 +2,7 @@
   "version": 2,
   "data": {
     "alpine": {
-      "version": "3.24.4"
+      "version": "3.25.0"
     },
     "archlinux": {
       "version": "base-20261129.0.632636"
