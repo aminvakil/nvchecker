@@ -29,7 +29,7 @@
       "creation_time": "2026-11-19T20:29:54Z"
     },
     "ocserv": {
-      "version": "1.6.0"
+      "version": "1.6.1"
     },
     "pi-codex-imagegen": {
       "version": "0.0.19",
