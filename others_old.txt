@@ -32,8 +32,8 @@
       "version": "1.6.0"
     },
     "pi-codex-imagegen": {
-      "version": "0.0.18",
-      "url": "https://www.npmjs.com/package/@howaboua/pi-codex-imagegen/v/0.0.18"
+      "version": "0.0.19",
+      "url": "https://www.npmjs.com/package/@howaboua/pi-codex-imagegen/v/0.0.19"
     },
     "pi-gippity-control": {
       "version": "0.0.36",
