@@ -161,3 +161,9 @@ source = "github"
 github = "ShahabSL/Skirk"
 use_latest_release = true
 prefix = "v"
+
+[freehand]
+source = "github"
+github = "microsoft/FreeHand"
+use_max_tag = true
+prefix = "v"
