@@ -14,7 +14,7 @@
       "version": "trixie-20261123"
     },
     "golang": {
-      "version": "1.27.4-alpine"
+      "version": "1.27.5-alpine"
     },
     "ubuntu22": {
       "version": "jammy-20261114.1"
