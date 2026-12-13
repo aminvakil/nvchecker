@@ -17,10 +17,10 @@
       "version": "46"
     },
     "mkinitcpio-systemd-extras": {
-      "version": "v0.10.4",
-      "gitref": "refs/tags/v0.10.4",
-      "revision": "82e4480ec7bf7b2558ce86ba946404d63a479c79",
-      "url": "https://github.com/wolegis/mkinitcpio-systemd-extras/releases/tag/v0.10.4"
+      "version": "v0.10.5",
+      "gitref": "refs/tags/v0.10.5",
+      "revision": "e5c7d460f0ee12e5e9f147c78c81a5a5e049bf4a",
+      "url": "https://github.com/wolegis/mkinitcpio-systemd-extras/releases/tag/v0.10.5"
     },
     "node_exporter": {
       "version": "v1.13.1",
