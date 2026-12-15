@@ -84,6 +84,12 @@
       "url": "https://github.com/hadolint/hadolint/releases/tag/v2.16.1",
       "creation_time": "2026-12-07T12:58:46Z"
     },
+    "hyperframes": {
+      "version": "0.10.46",
+      "gitref": "refs/tags/v0.10.46",
+      "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46",
+      "creation_time": "2026-12-15T11:08:02Z"
+    },
     "jmeter-plugins-manager": {
       "version": "2.0"
     },
