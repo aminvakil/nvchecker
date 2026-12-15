@@ -167,3 +167,9 @@ source = "github"
 github = "microsoft/FreeHand"
 use_max_tag = true
 prefix = "v"
+
+[hyperframes]
+source = "github"
+github = "heygen-com/hyperframes"
+use_latest_release = true
+prefix = "v"
