@@ -43,6 +43,10 @@ npm = "@howaboua/pi-codex-imagegen"
 source = "npm"
 npm = "@howaboua/pi-gippity-control"
 
+[pi-voice-live]
+source = "npm"
+npm = "@howaboua/pi-live-voice"
+
 [gondolin]
 source = "github"
 github = "earendil-works/gondolin"
