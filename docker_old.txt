@@ -17,7 +17,7 @@
       "version": "1.27.5-alpine"
     },
     "ubuntu22": {
-      "version": "jammy-20261114.1"
+      "version": "jammy-20261214.1"
     },
     "ubuntu24": {
       "version": "noble-20261120.1"
