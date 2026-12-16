@@ -20,7 +20,7 @@
       "version": "jammy-20261214.1"
     },
     "ubuntu24": {
-      "version": "noble-20261120.1"
+      "version": "noble-20261214"
     },
     "ubuntu26": {
       "version": "resolute-20261123"
