@@ -32,8 +32,8 @@
       "version": "1.6.1"
     },
     "pi-codex-imagegen": {
-      "version": "0.0.20",
-      "url": "https://www.npmjs.com/package/@howaboua/pi-codex-imagegen/v/0.0.20"
+      "version": "0.0.21",
+      "url": "https://www.npmjs.com/package/@howaboua/pi-codex-imagegen/v/0.0.21"
     },
     "pi-durable-gippity-voice": {
       "version": "0.14.0",
