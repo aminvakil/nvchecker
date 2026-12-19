@@ -11,7 +11,7 @@
       "version": "bookworm-20261218"
     },
     "debian13": {
-      "version": "trixie-20261123"
+      "version": "trixie-20261218"
     },
     "golang": {
       "version": "1.27.5-alpine"
