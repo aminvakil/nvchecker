@@ -8,7 +8,7 @@
       "version": "base-20261213.0.638843"
     },
     "debian12": {
-      "version": "bookworm-20261123"
+      "version": "bookworm-20261218"
     },
     "debian13": {
       "version": "trixie-20261123"
