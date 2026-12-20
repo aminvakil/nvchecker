@@ -62,10 +62,10 @@
       "url": "https://github.com/ycd/dstp/releases/tag/v0.4.23"
     },
     "freehand": {
-      "version": "0.1.5",
-      "gitref": "refs/tags/v0.1.5",
-      "revision": "a4141a74de5a0bb83bcc72be45eeeb33792f50b7",
-      "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.5"
+      "version": "0.1.6",
+      "gitref": "refs/tags/v0.1.6",
+      "revision": "b497b57d371417c9bb6d36cafa147e10e841d6d1",
+      "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.6"
     },
     "gnome-shell-extension-workspace-matrix": {
       "version": "13.0",
