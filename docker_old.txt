@@ -5,7 +5,7 @@
       "version": "3.25.1"
     },
     "archlinux": {
-      "version": "base-20261213.0.638843"
+      "version": "base-20261220.0.641360"
     },
     "debian12": {
       "version": "bookworm-20261218"
