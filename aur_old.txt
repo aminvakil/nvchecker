@@ -85,10 +85,10 @@
       "creation_time": "2026-12-18T15:59:07Z"
     },
     "hyperframes": {
-      "version": "0.10.58",
-      "gitref": "refs/tags/v0.10.58",
-      "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58",
-      "creation_time": "2026-12-20T21:18:18Z"
+      "version": "0.10.60",
+      "gitref": "refs/tags/v0.10.60",
+      "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.60",
+      "creation_time": "2026-12-22T03:41:38Z"
     },
     "jmeter-plugins-manager": {
       "version": "2.0"
