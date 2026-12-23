@@ -105,10 +105,10 @@
       "creation_time": "2026-10-12T18:33:58Z"
     },
     "opkssh": {
-      "version": "0.20.0",
-      "gitref": "refs/tags/v0.20.0",
-      "revision": "9dd6bfd7658df7b861d0f37ff3f34cd2da9cf3ed",
-      "url": "https://github.com/openpubkey/opkssh/releases/tag/v0.20.0"
+      "version": "0.21.0",
+      "gitref": "refs/tags/v0.21.0",
+      "revision": "f45d1e5691d3586002950224b70c442e429baf2e",
+      "url": "https://github.com/openpubkey/opkssh/releases/tag/v0.21.0"
     },
     "paqet": {
       "version": "1.0.0-alpha.21",
