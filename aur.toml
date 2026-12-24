@@ -108,7 +108,7 @@ github = "UPB-SysSec/DPYProxy"
 use_latest_release = true
 prefix = "v"
 
-[pi]
+[pi-coding-agent]
 source = "github"
 github = "earendil-works/pi"
 use_latest_release = true
