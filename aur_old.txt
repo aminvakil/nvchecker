@@ -34,10 +34,10 @@
       "url": "https://github.com/coreos/butane/releases/tag/v0.29.0"
     },
     "cadvisor": {
-      "version": "0.61.1",
-      "gitref": "refs/tags/v0.61.1",
-      "url": "https://github.com/google/cadvisor/releases/tag/v0.61.1",
-      "creation_time": "2026-11-18T20:46:56Z"
+      "version": "0.62.0",
+      "gitref": "refs/tags/v0.62.0",
+      "url": "https://github.com/google/cadvisor/releases/tag/v0.62.0",
+      "creation_time": "2026-12-24T14:30:56Z"
     },
     "codex-security": {
       "version": "0.17.0",
