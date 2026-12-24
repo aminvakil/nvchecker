@@ -145,9 +145,9 @@
       "creation_time": "2026-10-26T03:51:32.109674Z"
     },
     "spotipyFree": {
-      "version": "1.9.15",
-      "url": "https://pypi.org/project/spotipyFree/1.9.15/",
-      "creation_time": "2026-11-23T02:11:07.993653Z"
+      "version": "1.9.16",
+      "url": "https://pypi.org/project/spotipyFree/1.9.16/",
+      "creation_time": "2026-12-23T19:29:54.089919Z"
     },
     "tvpipe": {
       "version": "0.4.1",
