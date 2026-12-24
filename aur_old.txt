@@ -116,7 +116,7 @@
       "url": "https://github.com/hanselime/paqet/releases/tag/v1.0.0-alpha.21",
       "creation_time": "2026-08-22T12:23:49Z"
     },
-    "pi": {
+    "pi-coding-agent": {
       "version": "1.11.0",
       "gitref": "refs/tags/v1.11.0",
       "url": "https://github.com/earendil-works/pi/releases/tag/v1.11.0",
