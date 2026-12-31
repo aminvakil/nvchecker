@@ -79,10 +79,10 @@
       "url": "https://github.com/google/tsunami-security-scanner/releases/tag/v0.2.0"
     },
     "hadolint": {
-      "version": "v2.19.0",
-      "gitref": "refs/tags/v2.19.0",
-      "url": "https://github.com/hadolint/hadolint/releases/tag/v2.19.0",
-      "creation_time": "2026-12-29T17:30:05Z"
+      "version": "v2.20.0",
+      "gitref": "refs/tags/v2.20.0",
+      "url": "https://github.com/hadolint/hadolint/releases/tag/v2.20.0",
+      "creation_time": "2026-12-31T01:23:15Z"
     },
     "hyperframes": {
       "version": "0.10.82",
