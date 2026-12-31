@@ -156,10 +156,10 @@
       "creation_time": "2026-11-24T11:37:33Z"
     },
     "xray": {
-      "version": "26.12.22",
-      "gitref": "refs/tags/v26.12.22",
-      "url": "https://github.com/XTLS/Xray-core/releases/tag/v26.12.22",
-      "creation_time": "2026-12-22T15:39:31Z"
+      "version": "26.12.31",
+      "gitref": "refs/tags/v26.12.31",
+      "url": "https://github.com/XTLS/Xray-core/releases/tag/v26.12.31",
+      "creation_time": "2026-12-31T04:53:09Z"
     },
     "xssmap": {
       "version": "20200305.152024",
